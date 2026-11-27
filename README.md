@@ -10,7 +10,7 @@ A little more about me 🎨
 
 🐶 Huge dog person — especially Pomeranians!
 
-🏋️ Hobbies: gym, reading, puzzles, and occasionally gaming.
+🏋️ Hobbies: gym, reading, puzzles, furniture assembling, and occasionally gaming.
 
 Always curious about the connections between data, healthcare, and creativity.
 
